@@ -1,4 +1,4 @@
-# Kong Roadmap
+# Roadmap
 
 This is the official Kong roadmap until we reach **1.0** (January 2016) and a solid foundation to what is coming next. Over time we may add more features following customers feedback and we may also move issues around and prioritize them differently to what you see now. 
 
