@@ -6,17 +6,65 @@ Here you will find a very high level direction and over time we may add more fea
 
 Typically there will be multiple iterative minor releases within major versions. 
 
-* **v 0.5 - August 15th,2015**
+### v 0.5 - August 15th,2015
 
-* **v 0.6 - Sept 15th, 2015**
+* **Core**
 
-* **v 0.7 - Oct 15th, 2015**
+* **DAO**
 
-* **v 0.8 - Nov 15th, 2015**
+* **Plugins**
 
-* **v 0.9 - Dec 15th, 2015**
+* **Distribution**
 
-* **v 1.0 - Jan 15th, 2016**
+### v 0.6 - Sept 15th, 2015
+
+* **Core**
+
+* **DAO**
+
+* **Plugins**
+
+* **Distribution**
+
+### v 0.7 - Oct 15th, 2015
+
+* **Core**
+
+* **DAO**
+
+* **Plugins**
+
+* **Distribution**
+
+### v 0.8 - Nov 15th, 2015
+
+* **Core**
+
+* **DAO**
+
+* **Plugins**
+
+* **Distribution**
+
+### v 0.9 - Dec 15th, 2015
+
+* **Core**
+
+* **DAO**
+
+* **Plugins**
+
+* **Distribution**
+
+### v 1.0 - Jan 15th, 2016
+
+* **Core**
+
+* **DAO**
+
+* **Plugins**
+
+* **Distribution**
 
 
 
