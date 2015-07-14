@@ -27,9 +27,6 @@ Webhooks
 AWS AMI 
 
 
-
-
-
 ### v 0.6 - Sept 17th, 2015
 
 * **Core**
@@ -68,6 +65,7 @@ PostgreSQL support
 * **Plugins**
 
 Dev Portal
+
 API Billing 
 
 
