@@ -6,7 +6,7 @@ Here you will find a very high level direction and over time we may add more fea
 
 Typically there will be a few iterative minor releases within major versions. 
 
-### `v0.5` - August 14th,2015
+## `v0.5` - August 14th, 2015
 
 * **Core**
 
@@ -27,7 +27,7 @@ Webhooks
 AWS AMI 
 
 
-### `v0.6` - Sept 17th, 2015
+## `v0.6` - Sept 17th, 2015
 
 * **Core**
 
@@ -53,7 +53,7 @@ FreeBSD
 Digital Ocean Droplet
 
 
-### `v0.7` - Oct 15th, 2015
+## `v0.7` - Oct 15th, 2015
 
 * **Core**
 
@@ -73,7 +73,7 @@ API Billing
 
 Windows Azure
 
-### `v0.8` - Nov 19th, 2015
+## `v0.8` - Nov 19th, 2015
 
 * **Core**
 
@@ -87,7 +87,7 @@ DynamoDB support
 
 Heroku
 
-### `v0.9` - Dec 17th, 2015
+## `v0.9` - Dec 17th, 2015
 
 * **Core**
 
@@ -97,7 +97,7 @@ Heroku
 
 * **Distribution**
 
-### `v1.0` - Jan 26th, 2016
+## `v1.0` - Jan 26th, 2016
 
 * **Core**
 
@@ -106,9 +106,3 @@ Heroku
 * **Plugins**
 
 * **Distribution**
-
-
-
-
-
-
