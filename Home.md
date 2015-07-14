@@ -19,6 +19,7 @@ Auth for Cassandra
 * **Plugins**
 
 Load Balancer
+Webhooks
 
 * **Distribution**
 
@@ -66,6 +67,7 @@ PostgreSQL support
 * **Plugins**
 
 Dev Portal
+API Billing 
 
 
 * **Distribution**
