@@ -9,48 +9,70 @@ Typically there will be a few iterative minor releases within major versions.
 ### v 0.5 - August 14th,2015
 
 * **Core**
-Cluster Awarness
+
+Improving Core
 
 * **DAO**
+
 Auth for Cassandra
 
 * **Plugins**
+
 Load Balancer
 
 * **Distribution**
+
 AWS AMI 
+
 
 ### v 0.6 - Sept 17th, 2015
 
 * **Core**
 
+Cluster Awareness
+
+
 * **DAO**
 
+
 * **Plugins**
-Spin out plguins on their own repos
+
+Spin off plugins (on their own repos)
+
 Caching
+
 LDAP
 
 * **Distribution**
+
+FreeBSD
+
 Digital Ocean Droplet
+
 
 ### v 0.7 - Oct 15th, 2015
 
 * **Core**
 
 * **DAO**
+
 PostgreSQL support
 
 * **Plugins**
 
+Dev Portal
+
 
 * **Distribution**
+
+Windows Azure
 
 ### v 0.8 - Nov 19th, 2015
 
 * **Core**
 
 * **DAO**
+
 DynamoDB support
 
 * **Plugins**
