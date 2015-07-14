@@ -9,12 +9,16 @@ Typically there will be a few iterative minor releases within major versions.
 ### v 0.5 - August 14th,2015
 
 * **Core**
+Cluster Awarness
 
 * **DAO**
+Auth for Cassandra
 
 * **Plugins**
+Load Balancer
 
 * **Distribution**
+AWS AMI 
 
 ### v 0.6 - Sept 17th, 2015
 
@@ -23,16 +27,22 @@ Typically there will be a few iterative minor releases within major versions.
 * **DAO**
 
 * **Plugins**
+Spin out plguins on their own repos
+Caching
+LDAP
 
 * **Distribution**
+Digital Ocean Droplet
 
 ### v 0.7 - Oct 15th, 2015
 
 * **Core**
 
 * **DAO**
+PostgreSQL support
 
 * **Plugins**
+
 
 * **Distribution**
 
@@ -41,6 +51,7 @@ Typically there will be a few iterative minor releases within major versions.
 * **Core**
 
 * **DAO**
+DynamoDB support
 
 * **Plugins**
 
