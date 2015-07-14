@@ -49,8 +49,7 @@ Typically there will be a few iterative minor releases within major versions.
   - DynamoDB support
 - **Plugins**
 - **Distribution**
-
-Heroku
+  - Heroku
 
 ## `v0.9` - Dec 17th, 2015
 
