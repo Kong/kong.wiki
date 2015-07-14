@@ -11,7 +11,7 @@ Typically there will be a few iterative minor releases within major versions.
 - **Core**
   - Improving Core
 - **DAO**
-  Auth for Cassandra
+  - Auth for Cassandra
 - **Plugins**
   - Load Balancer
   - Webhooks
