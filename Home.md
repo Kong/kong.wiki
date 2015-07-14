@@ -6,7 +6,7 @@ Here you will find a very high level direction and over time we may add more fea
 
 Typically there will be a few iterative minor releases within major versions. 
 
-### v 0.5 - August 15th,2015
+### v 0.5 - August 14th,2015
 
 * **Core**
 
@@ -16,7 +16,7 @@ Typically there will be a few iterative minor releases within major versions.
 
 * **Distribution**
 
-### v 0.6 - Sept 15th, 2015
+### v 0.6 - Sept 17th, 2015
 
 * **Core**
 
@@ -36,7 +36,7 @@ Typically there will be a few iterative minor releases within major versions.
 
 * **Distribution**
 
-### v 0.8 - Nov 15th, 2015
+### v 0.8 - Nov 19th, 2015
 
 * **Core**
 
@@ -46,7 +46,7 @@ Typically there will be a few iterative minor releases within major versions.
 
 * **Distribution**
 
-### v 0.9 - Dec 15th, 2015
+### v 0.9 - Dec 17th, 2015
 
 * **Core**
 
@@ -56,7 +56,7 @@ Typically there will be a few iterative minor releases within major versions.
 
 * **Distribution**
 
-### v 1.0 - Jan 15th, 2016
+### v 1.0 - Jan 26th, 2016
 
 * **Core**
 
