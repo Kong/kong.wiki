@@ -25,6 +25,9 @@ Load Balancer
 AWS AMI 
 
 
+
+
+
 ### v 0.6 - Sept 17th, 2015
 
 * **Core**
@@ -33,6 +36,7 @@ Cluster Awareness
 
 
 * **DAO**
+
 
 
 * **Plugins**
@@ -53,6 +57,7 @@ Digital Ocean Droplet
 ### v 0.7 - Oct 15th, 2015
 
 * **Core**
+
 
 * **DAO**
 
@@ -78,6 +83,8 @@ DynamoDB support
 * **Plugins**
 
 * **Distribution**
+
+Heroku
 
 ### v 0.9 - Dec 17th, 2015
 
