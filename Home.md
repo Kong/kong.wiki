@@ -8,101 +8,60 @@ Typically there will be a few iterative minor releases within major versions.
 
 ## `v0.5` - August 14th, 2015
 
-* **Core**
-
-Improving Core
-
-* **DAO**
-
-Auth for Cassandra
-
-* **Plugins**
-
-Load Balancer
-
-Webhooks
-
-* **Distribution**
-
-AWS AMI 
-
+- **Core**
+  Improving Core
+- **DAO**
+  Auth for Cassandra
+- **Plugins**
+  Load Balancer
+  Webhooks
+- **Distribution**
+  AWS AMI 
 
 ## `v0.6` - Sept 17th, 2015
 
-* **Core**
-
-Cluster Awareness
-
-
-* **DAO**
-
-
-
-* **Plugins**
-
-Spin off plugins (on their own repos)
-
-Caching
-
-LDAP
-
-* **Distribution**
-
-FreeBSD
-
-Digital Ocean Droplet
-
+- **Core**
+  Cluster Awareness
+- **DAO**
+- **Plugins**
+  Spin off plugins (on their own repos)
+  Caching
+  LDAP
+- **Distribution**
+  FreeBSD
+  Digital Ocean Droplet
 
 ## `v0.7` - Oct 15th, 2015
 
-* **Core**
-
-
-* **DAO**
-
-PostgreSQL support
-
-* **Plugins**
-
-Dev Portal
-
-API Billing 
-
-
-* **Distribution**
-
-Windows Azure
+- **Core**
+- **DAO**
+  PostgreSQL support
+- **Plugins**
+  Dev Portal
+  API Billing 
+- **Distribution**
+  Windows Azure
 
 ## `v0.8` - Nov 19th, 2015
 
-* **Core**
-
-* **DAO**
-
-DynamoDB support
-
-* **Plugins**
-
-* **Distribution**
+- **Core**
+- **DAO**
+  DynamoDB support
+- **Plugins**
+- **Distribution**
 
 Heroku
 
 ## `v0.9` - Dec 17th, 2015
 
-* **Core**
-
-* **DAO**
-
-* **Plugins**
-
-* **Distribution**
+- **Core**
+- **DAO**
+- **Plugins**
+- **Distribution**
 
 ## `v1.0` - Jan 26th, 2016
 
-* **Core**
-
-* **DAO**
-
-* **Plugins**
-
-* **Distribution**
+- **Core**
+- **DAO**
+- **Plugins**
+- **Distribution**
