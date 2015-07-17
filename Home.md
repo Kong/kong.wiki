@@ -10,11 +10,12 @@ Typically there will be a few iterative minor releases within major versions.
 
 - **Core**
   - Improving Core
+  - Move plugins out of the Core repo
 - **DAO**
   - Auth for Cassandra
 - **Plugins**
   - Load Balancer
-  - Webhooks
+  - JWT
 - **Distribution**
   - AWS AMI 
 
