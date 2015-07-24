@@ -12,7 +12,7 @@ The best way to contribute to the roadmap and feature discussions is to discuss 
 
 We collect all requests and ideas and share with the community for feedback, you should watch this space for further roadmap updates as well as the [project issues](https://github.com/Mashape/kong/issues).
 
-## `v0.5` - *August 30, 2015*
+## `v0.5` - *August 21, 2015*
 
 There are a number of reported obstacles that are currently limiting faster adoption, primarily around initial setup requirements (Cassandra, Distributions, Configuration) and ease of customization (Guides, Plugins)
 
