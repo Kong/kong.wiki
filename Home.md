@@ -12,7 +12,7 @@ The best way to contribute to the roadmap and feature discussions is to discuss 
 
 We collect all requests and ideas and share with the community for feedback, you should watch this space for further roadmap updates as well as the [project issues](https://github.com/Mashape/kong/issues).
 
-## `v0.5` - *August 30th, 2015*
+## `v0.5` - *August 30, 2015*
 
 There are a number of reported obstacles that are currently limiting faster adoption, primarily around initial setup requirements (Cassandra, Distributions, Configuration) and ease of customization (Guides, Plugins)
 
@@ -38,7 +38,7 @@ The goal is to address those issues through:
   - load testing
   - coverage scenarios for every plugin combination
 
-## `v0.6` - *Sept 30th, 2015*
+## `v0.6` - *Sept 30, 2015*
 
 With the plugin separation from the Kong Core, faster iteration of individual plugin features and releases will become more feasible, which frees the community to contribute to plugin development separately from the Kong Core, while the Core team can focus on improving the architecture as follows:
 
