@@ -38,7 +38,7 @@ The goal is to address those issues through:
   - load testing
   - coverage scenarios for every plugin combination
 
-## `v0.6` - *Sept 30, 2015*
+## `v0.6` - *Sept 21, 2015*
 
 With the plugin separation from the Kong Core, faster iteration of individual plugin features and releases will become more feasible, which frees the community to contribute to plugin development separately from the Kong Core, while the Core team can focus on improving the architecture as follows:
 
