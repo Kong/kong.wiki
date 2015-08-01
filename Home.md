@@ -35,6 +35,8 @@ The goal is to address those issues through:
 - video tutorials
 
 ###### Other
+- kong aws ami
+- kong droplet digitalocean
 - release benchmark suite
   - load testing
   - coverage scenarios for every plugin combination
