@@ -21,6 +21,7 @@ The goal is to address those issues through:
 ###### New Features
 - access control lists (ACL)
 - response rate limiting (a.k.a Data Usage)
+- auth for cassandra
 
 ###### Architecture
 - separate plugins into individual repositories
