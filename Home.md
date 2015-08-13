@@ -22,6 +22,7 @@ The goal is to address those issues through:
 - access control lists (ACL)
 - response rate limiting (a.k.a Data Usage)
 - auth for cassandra
+- JTW plugin (merge PR)
 
 ###### Architecture
 - separate plugins into individual repositories
