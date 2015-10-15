@@ -12,36 +12,6 @@ The best way to contribute to the roadmap and feature discussions is to discuss 
 
 We collect all requests and ideas and share with the community for feedback, you should watch this space for further roadmap updates as well as the [project issues](https://github.com/Mashape/kong/issues).
 
-## `v0.5` - *Sept, 2015*
-
-There are a number of reported obstacles that are currently limiting faster adoption, primarily around initial setup requirements (Cassandra, Distributions, Configuration) and ease of customization (Guides, Plugins)
-
-The goal is to address those issues through:
-
-###### New Features
-- access control lists (ACL)
-- response rate limiting (a.k.a Data Usage)
-- auth for cassandra
-- JTW plugin (merge PR)
-
-###### Architecture
-- separate plugins into individual repositories
-- determine how to bundle and package final product
-- configuration file optimization and detailed documentation
-
-###### Documentation 
-- write detailed guides
-  - guest posts are welcome
-  - illustrate usage of Kong to solve various problem scenarios
-- video tutorials
-
-###### Other
-- kong aws ami
-- kong droplet digitalocean
-- release benchmark suite
-  - load testing
-  - coverage scenarios for every plugin combination
-
 ## `v0.6` - *Oct, 2015*
 
 With the plugin separation from the Kong Core, faster iteration of individual plugin features and releases will become more feasible, which frees the community to contribute to plugin development separately from the Kong Core, while the Core team can focus on improving the architecture as follows:
