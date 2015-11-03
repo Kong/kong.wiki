@@ -17,7 +17,7 @@ We collect all requests and ideas and share with the community for feedback, you
 With the plugin separation from the Kong Core, faster iteration of individual plugin features and releases will become more feasible, which frees the community to contribute to plugin development separately from the Kong Core, while the Core team can focus on improving the architecture as follows:
 
 ###### Architecture
-- SQL DAO (PostgreSQL, MySQL, MSSQL, etc ...)
+- SQL DAO (PostgreSQL)
 - ability to customize plugin execution priority
 - expand plugin scoping options (global, vs. per endpoint, per method, per consumer, etc …)
 - cluster awareness
@@ -27,4 +27,3 @@ With the plugin separation from the Kong Core, faster iteration of individual pl
 - service discovery integration (could be just better guides for use with different products)
 - caching control & customization
 
-**Note**: at this point, plugins will be maintained separately from the Core, and would each their own individual milestones and goals within the scope of the plugin logic.
