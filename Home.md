@@ -28,3 +28,5 @@ With the plugin separation from the Kong Core, faster iteration of individual pl
 - caching control & customization
 
 ## `v0.6.0` - *Dec, 2015*
+
+*TBD*
