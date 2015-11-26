@@ -12,21 +12,11 @@ The best way to contribute to the roadmap and feature discussions is to discuss 
 
 We collect all requests and ideas and share with the community for feedback, you should watch this space for further roadmap updates as well as the [project issues](https://github.com/Mashape/kong/issues).
 
-## `v0.5.0` - *Nov, 2015*
-
-With the plugin separation from the Kong Core, faster iteration of individual plugin features and releases will become more feasible, which frees the community to contribute to plugin development separately from the Kong Core, while the Core team can focus on improving the architecture as follows:
-
-###### Architecture
-- SQL DAO (PostgreSQL)
-- ability to customize plugin execution priority
-- expand plugin scoping options (global, vs. per endpoint, per method, per consumer, etc …)
-- cluster awareness
-
-###### Plugins
-- load balancing (expose Nginx / Openresty functionality)
-- service discovery integration (could be just better guides for use with different products)
-- caching control & customization
 
 ## `v0.6.0` - *Dec, 2015*
 
-*TBD*
+###### Architecture
+- cluster awareness
+
+###### Plugins
+- service discovery integration (could be just better guides for use with different products)
