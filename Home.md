@@ -1,22 +1,13 @@
-## Roadmap Overview
+## Roadmap
 
-The following is the official roadmap goals and foundation to what is coming next, the information here will be kept at a very high level, and updated over time as we add/remove features following customers feedback.
+**See the project's [milestones](https://github.com/Mashape/kong/milestones)**.
 
-Typically there will be a few iterative patch releases between minor and major versions to address any critical issues and bug fixes.
-
-for detailed issue breakdown, please consult the project's [milestones](https://github.com/Mashape/kong/milestones)
+Those are the official roadmap goals, broken down month by month. The information there will be kept at high level and updated over time as we add/remove features following community feedback.
 
 ### How to Contribute?
 
-The best way to contribute to the roadmap and feature discussions is to discuss with the Mashape Team and Kong Community in realtime through the [Gitter chat channel](https://gitter.im/Mashape/kong) or by simply starting a [new issue](https://github.com/Mashape/kong/wiki/_new) discussion thread.
+The best way to contribute to the roadmap and feature discussions is by talking with the Mashape Team and Kong Community in realtime through the [Gitter chat](https://gitter.im/Mashape/kong), or by starting a [new issue](https://github.com/Mashape/kong/issues/new) as a discussion thread.
 
-We collect all requests and ideas and share with the community for feedback, you should watch this space for further roadmap updates as well as the [project issues](https://github.com/Mashape/kong/issues).
+See the [Contributing Guidelines](https://github.com/Mashape/kong/blob/master/CONTRIBUTING.md#want-a-feature) before doing so.
 
-
-## `v0.6.0` - *Dec, 2015*
-
-###### Architecture
-- cluster awareness
-
-###### Plugins
-- service discovery integration (could be just better guides for use with different products)
+We collect all requests and ideas and share with the community for feedback, you should watch the milestones and issues for further roadmap updates.
