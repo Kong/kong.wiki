@@ -8,6 +8,6 @@ Those are the official roadmap goals, broken down month by month. The informatio
 
 The best way to contribute to the roadmap and feature discussions is by talking with the Mashape Team and Kong Community in realtime through the [Gitter chat](https://gitter.im/Mashape/kong), or by starting a [new issue](https://github.com/Mashape/kong/issues/new) as a discussion thread.
 
-See the [Contributing Guidelines](https://github.com/Mashape/kong/blob/master/CONTRIBUTING.md#want-a-feature) before doing so.
+See the [Contributing Guidelines](https://github.com/Mashape/kong/blob/master/CONTRIBUTING.md) before doing so.
 
 We collect all requests and ideas and share with the community for feedback, you should watch the milestones and issues for further roadmap updates.
