@@ -1,3 +1,8 @@
+## Kong Wiki
+  - [Roadmap](#roadmap)
+  - [Release Process](/Mashape/kong/wiki/Release-Process)
+  - [Release Managers](/Mashape/kong/wiki/Release-Managers)
+
 ## Roadmap
 
 **See the project's [milestones](https://github.com/Mashape/kong/milestones)**.
