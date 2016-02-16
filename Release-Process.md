@@ -9,11 +9,9 @@ This document details the release process adopted by Kong to deliver frequent an
 
 ## Branching model
 
-The chosen branching model is [git-flow](http://danielkummer.github.io/git-flow-cheatsheet/).
-
 #### Permanent branches
 - `master` is the latest, stable branch.
-- `develop` contains completed features yet to be released in the release following the current `release/x.y` version.
+- `next` contains completed features yet to be released in the release following the current `release/x.y` version.
 
 #### Temporary branches 
 - `release/x.y` is the next, upcoming release, its tip is the current release-candidate for version `x.y`. Every new release branch is based on `develop`, and eventually be merged into `master` and `develop` once released as stable.
@@ -34,60 +32,55 @@ Current members rotating for the role of release manager:
 
 Aside from the role of release manager, the role of "packager" is currently attributed to [@thefosk](https://github.com/thefosk) (only). The packager is responsible for building the distribution packages for each platform and uploading them to the GitHub releases.
 
+### Development
+
+A release cycle consists of **one month** of development, leading to a "release week". During the development, the release manager is responsible for keeping track of the current features being built, and synchronizing the merges.
+
 ### Creating releases
 
-A release cycle consists of **two weeks** of development, followed by the release of a "release-candidate" version (referred to as "RCx") on the **Wednesday** of that week, lead by the current release manager. Along with a new RC, each cycle might also end with the promotion of the previous RC as the current stable version (or "latest").
+On the **Wednesday** of the release week, two scenarios arise:
 
-The process goes as follow:
+- Release a new RC (that is, if there isn't already one still being tested)
+- Promote the latest RC to "stable" (if considered so by the team)
 
-- RC is stable and can be promoted. [See tasks](#)
-  - Promote the latest RC.
-  - Create a new RC base from the new features of that cycle.
-- RC is not stable. [See tasks]
-  - Do not promote the latest RC.
-  - Create a new RC with the appropriate bug fixes.
+Wether one or the other happens, it is the release manager's responsibility to accomplish those tasks. Ultimately, both of those tasks end up with the appropriate branches merged in the repository, changelog updates, and a new tag pointing out the new version for the package manager. Ideally, such a tag should be available by Wednesday morning so the package manager can start the process.
 
-Hence, every two weeks, a release-candidate will always be proposed for testing to the public. The content of this RC varies depending on wether the previous RC was stable or not. If it was, then this RC is entirely new and contains new features. If it was not, this RC will contain the appropriate bug fixes. Principle; once an RC is created, functionality for that release is frozen, only bugfixes will be applied.
-
-The release manager is responsible to get the release **to be completed by Wednesday morning**, so the packages can be built and uploaded in time. Its work is considered done when the appropriate tags have been created on the repo: one for the RC and eventually one for the new stable release.
-
-An exception to the bi-weekly cycle is a hotfix that can be released at any given time.
-
-#### When the release-candidate is stable
-
-If during the last two weeks, the latest release-candidate was not subject to any bug, the latest RC (branch `release/x.y`) is promoted to being stable.
+#### Create a release candidate
 
 Tasks:
-- Merge the current RC branch (`release/x.y`) into both `master` and `develop`, and then delete it.
-- Ensuring that all tests are passing on `master`.
-- Making sure the Changelog is up-to-date.
-- A new release tag (`x.y.z`) is to be created on `master`.
-- Create a new `release/x.y+1` branch from `develop`, exposing the new features for public testing in the RC for this week.
-- Tagging the release `x.y-rc1` as this week's new RC (ideally PGP-signed).
-
-#### When the release-candidate is not stable
-
-If the latest RC was subject to bugs, it is **not** to be promoted to stable. The same `release/x.y` branch will be tagged to create this week's RC (`x.y-rcN+1`), including the appropriate bug fixes, but with no new functionalities.
-
-Tasks:
-- Making sure the appropriate bug fixes are merged into the current RC branch (`release/x.y`).
+- Create a new RC branch (`release/x.y`) from `next`.
 - Ensuring that all tests are passing on that branch.
 - Making sure the Changelog is up-to-date.
-- A new release tag (`x.y-rcN+1`) is to be created on `release/x.y` (ideally PGP-signed).
+- Bump the version in the appropriate files (rockspec) to `x.y.0rc1`.
+- A new release tag (`x.y.0-rc1`) is to be created on `release/x.y` (ideally PGP-signed).
+
+#### Promote a release candidate as stable
+
+If the team/community agrees on the stability of the latest release-candidate, the said RC (branch `release/x.y`) is promoted to being stable.
+
+Tasks:
+- Bump the version in the appropriate files (rockspec) to `x.y.0`.
+- Merge the current RC branch (`release/x.y`) into both `master` and `next`, and then delete it.
+- Ensuring that all tests are passing on `master`.
+- Making sure the Changelog is up-to-date.
+- A new release tag (`x.y.0`) is to be created on `master`.
 
 #### Releasing a hotfix
 
-When a bug affecting `master` is discovered, a hotfix patch can be applied and released at any given time.
+We distinguish two types of hotfixes: those on the current stable version, and those in RCs.
 
-Tasks:
+On stable:
 - The patch should be created in a `hotfix/xxx` branch based from `master` and contain the appropriate regression tests.
 - Ensure that all the tests are passing.
-- Merge the patch to `master`, `release/x.y`. Then merge `release/x.y` into `develop`.
-- A new release tag (`x.y.z+1`) is to be created on `master`.
+- Merge the patch to `master` and `next`.
+- A new release tag (`x.y.z+1`) is to be created on `master`, and a release must be available as soon as possible.
 
-The release needs to be available as soon as possible.
+On RCs:
+- The patch should be applied in the `release/x.y` branch of the RC, and this, even if the bug also affects `next`. The patch should also contain the appropriate regression tests.
+- Ensure that all the tests are passing.
+- A new release tag (`x.y-rc+1`) is to be created on `release/x.y`.
 
-### Shipping the release
+### Shipping releases
 
 If the appropriate tags are created in time by the release manager, the distribution packages can be created on Wednesday morning.
 
