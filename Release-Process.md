@@ -1,11 +1,12 @@
-This document details the release process adopted by Kong to deliver frequent and stable releases. It is effective starting after the 0.6.0 release.
+This document details the release process adopted by Kong to deliver frequent and stable releases. Kong follows a **one month** development cycle followed by the release of a release-candidate.
 
 ## Summary
 
 - [Branching model](#branching-model)
 - [Release roles](#release-roles)
+- [Development](#development)
 - [Creating releases](#creating-releases)
-- [Shipping the release](#shipping-the-release)
+- [Shipping releases](#shipping-releases)
 
 ## Branching model
 
@@ -14,11 +15,11 @@ This document details the release process adopted by Kong to deliver frequent an
 - `next` contains completed features yet to be released in the release following the current `release/x.y` version.
 
 #### Temporary branches 
-- `release/x.y` is the next, upcoming release, its tip is the current release-candidate for version `x.y`. Every new release branch is based on `develop`, and eventually be merged into `master` and `develop` once released as stable.
+- `release/x.y` is the next, upcoming release, its tip is the current release-candidate for version `x.y`. Every new release branch is based on `next`, and eventually be merged into `master` and `next` once released as stable.
 
 #### Feature/bugfix branches
-- `feature/xxx` branches are branched of `develop` and contain 1 specific feature. They are to be merged in `develop` once they are set for the next release.
-- Bug fixes are to be applied on the tip of the topic that introduced it. It could be `master`, in which case, the fix is to be created in a `hotfix/xxx` branch and applied to `master`, `develop` and the current `release/x.y` branch. If it is not introduced in `master`, the fix is to be created in a `fix/xxx` branch and applied to `develop`.
+- `feature/xxx` branches are branched of `next` and contain 1 specific feature. They are to be merged in `next` once they are set for the next release.
+- Bug fixes are to be applied on the tip of the topic that introduced it. It could be `master`, in which case, the fix is to be created in a `hotfix/xxx` branch and applied to `master`, `next` and the current `release/x.y` branch. If it is not introduced in `master`, the fix is to be created in a `fix/xxx` branch and applied to `next`. If the bug affects the current release candidate, it is to be applied on the `release/x.y` branch only.
 
 ### Release roles
 
@@ -65,7 +66,7 @@ Tasks:
 - Making sure the Changelog is up-to-date.
 - A new release tag (`x.y.0`) is to be created on `master`.
 
-#### Releasing a hotfix
+#### Releasing hotfixes
 
 We distinguish two types of hotfixes: those on the current stable version, and those in RCs.
 
@@ -76,7 +77,7 @@ On stable:
 - A new release tag (`x.y.z+1`) is to be created on `master`, and a release must be available as soon as possible.
 
 On RCs:
-- The patch should be applied in the `release/x.y` branch of the RC, and this, even if the bug also affects `next`. The patch should also contain the appropriate regression tests.
+- The patch should be applied in the `release/x.y` branch of the RC, and only therem, even if the bug also affects `next`. The patch should also contain the appropriate regression tests.
 - Ensure that all the tests are passing.
 - A new release tag (`x.y-rc+1`) is to be created on `release/x.y`.
 
