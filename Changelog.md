@@ -1,5 +1,13 @@
 ## [Unreleased][unreleased]
 
+### Changed
+
+- Plugins:
+  - key-auth: Credentials can now be sent in the request body.
+  [#2493](https://github.com/Mashape/kong/pull/2493)
+  - cors: Origins can now be defined as regular expressions.
+  [#2482](https://github.com/Mashape/kong/pull/2482)
+
 ## [0.10.2] - 2017/05/01
 
 ### Changed
