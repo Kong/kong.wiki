@@ -10,6 +10,10 @@
 
 ### Fixed
 
+- APIs matching: prioritize APIs with longer `uris` when said
+  APIs also define `hosts` and/or `methods` as well. Thanks
+  [@leonzz](https://github.com/leonzz) for the patch.
+  [#2523](https://github.com/Mashape/kong/pull/2523)
 - SSL connections to Cassandra can now properly verify the 
   certificate in use (when `cassandra_ssl_verify` is enabled).
   [#2531](https://github.com/Mashape/kong/pull/2531)
