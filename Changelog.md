@@ -1,7 +1,14 @@
 ## Unreleased (master) - 0.10.3
 
-### Changes
+### Changed
 
+- TLS connections are now handled with a modern list of
+  accepted ciphers, as per the Mozilla recommended TLS
+  ciphers list.
+  See https://wiki.mozilla.org/Security/Server_Side_TLS
+  This behavior is configurable via the newly
+  introduced configuration properties described in the
+  below "Added" section.
 - Plugins:
   - rate-limiting: Performance improvements when using the
     `cluster` policy. The number of round trips to the
@@ -11,6 +18,19 @@
 
 ### Added
 
+- New `ssl_cipher_suite` and `ssl_ciphers` configuration 
+  properties to configure the desired set of accepted ciphers, 
+  based on the Mozilla recommended TLS ciphers list. 
+  [#2555](https://github.com/Mashape/kong/pull/2555)
+- New `proxy_ssl_certificate` and `proxy_ssl_certificate_key`
+  configuration properties. These properties configure the 
+  Nginx directives bearing the same name, to set client
+  certificates to Kong when connecting to your upstream services.
+  [#2556](https://github.com/Mashape/kong/pull/2556)
+- Proxy and Admin API access and error log paths are now
+  configurable. Access logs can be entirely disabled if
+  desired. 
+  [#2552](https://github.com/Mashape/kong/pull/2552)
 - Plugins:
   - Logging plugins: The produced logs include a new `tries`
     field which contains, which includes the upstream
