@@ -1,18 +1,15 @@
 ## Unreleased (master) - 0.10.3
 
-### Added
+### Changes
 
-- TLS connections are given stronger default configurations,
-  including the `ssl_prefer_server_ciphers on` directive, and
-  configurable TLS ciphers, based on the Mozilla recommended
-  TLS ciphers list.
-  [#2555](https://github.com/Mashape/kong/pull/2555)
-- Kong can now define the `proxy_ssl_certificate` and
-  `proxy_ssl_certificate_key directives`.
-  [#2556](https://github.com/Mashape/kong/pull/2556)
-- Proxy and Admin API access and error log paths are now configurable,
-  including the ability to disable writing access logs entirely.
-  [#2552](https://github.com/Mashape/kong/pull/2552).
+- Plugins:
+  - rate-limiting: Performance improvements when using the
+    `cluster` policy. The number of round trips to the
+    database has been limited to the number of configured
+    limits.
+    [#2488](https://github.com/Mashape/kong/pull/2488)
+
+### Added
 
 - Plugins:
   - Logging plugins: The produced logs include a new `tries`
