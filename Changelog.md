@@ -3,6 +3,10 @@
 ### Added
 
 - Plugins:
+  - Logging plugins: The produced logs include a new `tries`
+    field which contains, which includes the upstream
+    connection successes and failures of the load-balancer.
+    [#2429](https://github.com/Mashape/kong/pull/2429)
   - key-auth: Credentials can now be sent in the request body.
     [#2493](https://github.com/Mashape/kong/pull/2493)
   - cors: Origins can now be defined as regular expressions.
