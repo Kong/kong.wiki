@@ -5,7 +5,7 @@
 - TLS connections are now handled with a modern list of
   accepted ciphers, as per the Mozilla recommended TLS
   ciphers list.
-  See https://wiki.mozilla.org/Security/Server_Side_TLS
+  See https://wiki.mozilla.org/Security/Server_Side_TLS.
   This behavior is configurable via the newly
   introduced configuration properties described in the
   below "Added" section.
