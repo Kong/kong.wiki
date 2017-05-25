@@ -26,6 +26,10 @@
     invalid credentials are given and the `anonymous` user isn't
     configured.
     [#2508](https://github.com/Mashape/kong/pull/2508)
+  - rate-limiting: Effectively use the desired Redis database when
+    the `redis` policy is in use and the `config.redis_database`
+    property is set.
+    [#2481](https://github.com/Mashape/kong/pull/2481)
   - cors: The regression introduced in 0.10.1 regarding not
     sending the `*` wildcard when `conf.origin` was not specified
     has been fixed.
