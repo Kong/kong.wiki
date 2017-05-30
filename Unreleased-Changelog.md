@@ -13,6 +13,13 @@
   `trusted_ips` property introduced in this release in the
   [0.10 Configuration reference](https://getkong.org/docs/0.10.x/configuration/)
   , or read the [0.10 Proxy reference](https://getkong.org/docs/0.10.x/proxy/).
+- Admin API:
+  - :warning: The Admin API's `/status` endpoint does no return a count of
+    database entities in the `database.*` properties anymore. Instead, we now
+    return a `database.reachable` value, which is a boolean indicating whether
+    Kong can connect to the database or not. However, this boolean does not infer
+    the health of the database itself, only its reachability by Kong.
+    [#2567](https://github.com/Mashape/kong/pull/2567)
 - Plugins:
   - jwt: Remove the unique constraint on JWT secrets. You can now share the
   same secret among several Consumers.
