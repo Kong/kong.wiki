@@ -1,5 +1,12 @@
 ## Unreleased (master) - 0.10.4
 
+- New `error_default_type` configuration property. This setting is to specify a
+  MIME type that will be used as the error response body format when Nginx
+  encounters an error, but no `Accept` header was present in the request.
+  The default value is `text/plain` for backwards compatibility.
+  Thanks [@therealgambo](https://github.com/therealgambo) for the contribution!
+  [#2500](https://github.com/Mashape/kong/pull/2500)
+
 ## Unreleased (next) - 0.11rc1
 
 ### Changed
