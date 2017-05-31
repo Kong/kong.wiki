@@ -9,6 +9,12 @@
   Thanks [@therealgambo](https://github.com/therealgambo) for the contribution!
   [#2500](https://github.com/Mashape/kong/pull/2500)
 
+### Fixed
+
+- Properly strip the URI when an API has multiple `uris` and `strip_uri` is
+  enabled.
+  [#2582](https://github.com/Mashape/kong/pull/2582)
+
 ---
 
 ## Unreleased (next) - 0.11rc1
