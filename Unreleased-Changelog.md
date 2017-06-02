@@ -8,6 +8,10 @@
   The default value is `text/plain` for backwards compatibility.
   Thanks [@therealgambo](https://github.com/therealgambo) for the contribution!
   [#2500](https://github.com/Mashape/kong/pull/2500)
+- Plugins:
+  - aws-lambda: Define a custom response status when the upstream X-Amzn-Function-Error
+    header is "Unhandled". Thanks [@erran](https://github.com/erran) for the contribution!
+    [#2587](https://github.com/Mashape/kong/pull/2587)
 
 ### Fixed
 
