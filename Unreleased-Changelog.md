@@ -1,5 +1,13 @@
 ## Unreleased (master) - 0.10.4
 
+### Changed
+
+- :warning: If you use a custom Nginx configuration template, you must update it
+  to [add a new Nginx variable](https://github.com/Mashape/kong/commit/0010bce56279b61c98d824f17ca19e94a000c960#diff-0b2d338e3884d48c6adb1d956b3c07a0R111) 
+  and [update the `proxy_pass` directive](https://github.com/Mashape/kong/commit/0010bce56279b61c98d824f17ca19e94a000c960#diff-0b2d338e3884d48c6adb1d956b3c07a0R132).
+  This is to ensure transparent proxying of your clients URIs as described in the
+  below "Fixed" section of this release's notes.
+
 ### Added
 
 - New `error_default_type` configuration property. This setting is to specify a
