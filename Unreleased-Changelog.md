@@ -18,6 +18,9 @@
 - Properly strip the URI when an API has multiple `uris` and `strip_uri` is
   enabled.
   [#2582](https://github.com/Mashape/kong/pull/2582)
+- Kong now ensures that your clients URIs are transparently proxied upstream.
+  No percent-encoding/decoding or querystring stripping will occur anymore.
+  [#2519](https://github.com/Mashape/kong/pull/2519)
 - Plugins:
   - oauth2: When requesting a token from `/oauth2/token`, one can now pass the
   `client_id` as a request body parameter, while `client_id:client_secret` is
