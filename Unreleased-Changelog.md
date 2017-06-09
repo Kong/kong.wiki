@@ -68,7 +68,7 @@
   - jwt: Remove the unique constraint on JWT secrets. You can now share the
   same secret among several Consumers.
   [#2548](https://github.com/Mashape/kong/pull/2548)
-  - hmac: Validate the client-provided SHA-1256 of the request body. Thanks
+  - hmac: Validate the client-provided SHA-256 of the request body. Thanks
     [@vaibhavatul47](https://github.com/vaibhavatul47) for the contribution!
     [#2419](https://github.com/Mashape/kong/pull/2419)
 
