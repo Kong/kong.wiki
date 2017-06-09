@@ -7,6 +7,8 @@
   and [update the `proxy_pass` directive](https://github.com/Mashape/kong/commit/0010bce56279b61c98d824f17ca19e94a000c960#diff-0b2d338e3884d48c6adb1d956b3c07a0R132).
   This is to ensure transparent proxying of your clients URIs as described in the
   below "Fixed" section of this release's notes.
+- The `.kong_env` file created by Kong is now written without world-read permissions.
+  [#2611](https://github.com/Mashape/kong/pull/2611)
 
 ### Added
 
