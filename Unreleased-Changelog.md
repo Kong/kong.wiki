@@ -18,6 +18,10 @@
   The default value is `text/plain` for backwards compatibility.
   Thanks [@therealgambo](https://github.com/therealgambo) for the contribution!
   [#2500](https://github.com/Mashape/kong/pull/2500)
+- New configurable params to tune handling request body data via the `client_max_body_size`
+  and `client_body_buffer_size` directives (mirroring their Nginx counterparts). Note these
+  settings are only defined for proxy requests; request body handling in the Admin API
+  remains unchanged. [#2602](https://github.com/Mashape/kong/pull/2602)
 - Plugins:
   - aws-lambda: Define a custom response status when the upstream X-Amzn-Function-Error
     header is "Unhandled". Thanks [@erran](https://github.com/erran) for the contribution!
