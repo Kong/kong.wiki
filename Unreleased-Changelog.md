@@ -49,6 +49,13 @@
 
 ### Changed
 
+- :warning: Serf is **not** a dependency anymore. Kong nodes now handle
+  cache invalidation events via a built-in database polling mechanism.
+  See the new "Datastore Cache" section of the configuration file which
+  contains 3 new properties to configure this behavior. If you use Cassandra,
+  you must pay a particular attention to the `db_update_propagation` setting,
+  as you should not use the default value of `0`.
+  [#2561](https://github.com/Mashape/kong/pull/2561)
 - :warning: Previously, the `X-Forwarded-*` and `X-Real-IP` were trusted from
   any client by default, and forwarded upstream. With the introduction of the
   new `trusted_ips` property (see the below "Added" section), and to enforce
