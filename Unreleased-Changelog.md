@@ -9,6 +9,9 @@
   below "Fixed" section of this release's notes.
 - The `.kong_env` file created by Kong is now written without world-read permissions.
   [#2611](https://github.com/Mashape/kong/pull/2611)
+- The `data` response field of the `/upstreams/{upstream}/targets/active` Admin API
+  endpoint now returns a list (`[]`) instead of an object (`{}`) when no active
+  targets are present.[#2619](https://github.com/Mashape/kong/pull/2619)
 
 ### Added
 
