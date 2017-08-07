@@ -45,6 +45,10 @@
   some OAuth2 flows proposed out there, such as from Cloudflare Apps. Thanks
   [@cedum](https://github.com/cedum) for the patch!
   [#2577](https://github.com/Mashape/kong/pull/2577)
+  - datadog: No longer fire a background timer event when no API was matched,
+    a behavior which resulted the background thread aborting. Thanks
+    [@kjsteuer](https://github.com/kjsteuer) for the contribution!
+    [#2702](https://github.com/Mashape/kong/pull/2702)
 
 ---
 
