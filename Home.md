@@ -1,2 +1,2 @@
 ## Kong Wiki
-  - [Unreleased Changelog](/Mashape/kong/wiki/Unreleased-Changelog)
+  - [Unreleased Changelog](/kong/kong/blob/master/CHANGELOG.md)
